@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booksky</title>
+    <link rel="stylesheet" href="D:\Html\booksky\style.css">
+</head>
+
+<body>
+    <div class="head">
+
+        <div class="sam">
+            <h1>Booksky</h1>
+            <ul>
+                <li>
+                    <p>HOME</p>
+                </li>
+                <li>|</li>
+                <li>
+                    <p>CONTACT</p>
+                </li>
+                <li>|</li>
+                <li>
+                    <p>ABOUT</p>
+                </li>
+                <li>|</li>
+                <li>
+                    <p>CART</p>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+
+    <div class="container">
+        <div class="book-c">
+            <h2 id="title">White Nights</h2>
+            <h5 id="Author">Fyodor Dostoevsky</h5>
+            <hr>
+            <h3 id="desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus expedita ipsam minus quae
+                repellendus consectetur dolorem alias accusamus, harum fugiat voluptates blanditiis officiis eos, a unde
+                in aliquid numquam nemo?</h3>
+
+            <br> <button onclick="deletes(event)">Delete</button>
+        </div>
+    </div>
+
+
+    <div class="btn">
+        <button id="add" onclick="show()">+</button>
+    </div>
+
+
+    <div class="overlay"></div>
+
+
+    <div class="pop">
+        <h1>Add Book</h1>
+        <form>
+            <input type="text" placeholder="Book Title" id="rtitle">
+            <input type="text" placeholder="Book Author" id="rauthor">
+            <textarea placeholder="short discription" id="rdesc"></textarea>
+            <button type="submit" id="newb" >Add</button>
+            <button id='rm'>close</button>
+        </form>
+    </div>
+
+    <script src="D:\Html\booksky\script.js"></script>
+</body>
+
+</html>

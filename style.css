@@ -1,0 +1,149 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.head{
+    background-color: rgb(8, 8, 8);
+    color:white;
+    padding: 10px;
+}
+
+
+.sam ul,li,h1,p{
+    display: inline;
+ 
+}
+.sam li{
+   padding: 5px;
+}
+.sam ul{
+    margin-left: 60%;
+    cursor: pointer;
+}
+.sam p:hover{
+    background-color: yellow;
+    color:black;
+}
+
+
+.container{
+    padding:20px;
+
+    
+    
+}
+.book-c{
+    padding:15px;
+    background-color:black;
+    color:yellow;
+    width: 25%;
+    border-radius: 20px;
+    margin:20px;
+    display: inline-block;
+    vertical-align: top;
+     
+   
+}
+.book-c h2,h5{
+    color: white;
+    padding:5px;
+}
+.book-c h3{
+    padding-top: 3px;
+}
+.book-c button{
+    background-color: lightsalmon;
+    color:black;
+    border-radius: 20px;
+    padding: 5px 10px 5px 10px;
+    border:none;
+}
+
+.btn button{
+    background-color: black;
+    color:white;
+    border-radius: 100%;
+    font-size: 40px;
+    position:fixed;
+    bottom: 40px;
+    right: 30px;
+    border:none;
+    padding: 10px 15px 10px 15px;
+    cursor: pointer;
+}
+.btn button:hover{
+    background-color:black;
+    color:yellow;
+}
+
+.pop{
+    background-color: lightgreen;
+    color:black;
+    position: absolute;
+    left:35%;
+    top:20%;
+    width: 400px;
+    height: 300px;
+    padding:10px;
+    border-radius: 20px;
+    display:none;
+}
+.pop h1{
+    padding: 10px;
+}
+.pop form{
+    padding:15px;
+}
+.pop input{
+    width: 100%;
+    padding: 2px;
+    background:transparent;
+    margin-bottom: 10px;
+    margin-top: 5px;
+    font-size:large;
+    border:none;
+    border-bottom: solid black 2px;
+    outline: none;
+   
+}
+.pop textarea{
+    width: 100%;
+    padding: 2px;
+    background:transparent;
+    outline: none;
+    height: 100px;
+    margin-top: 5px;
+    font-size:large;
+    border:solid black 2px;
+}
+.pop button{
+    background-color: black;
+    color: white;
+    border-radius: 20px;
+    padding: 10px 15px 10px 15px;
+    border:none;
+    cursor: pointer;
+    margin:10px;
+}
+.pop button:hover{
+    background-color: yellow;
+    color: black;
+}
+
+.pop input::placeholder{
+    color: black;
+}
+.pop textarea::placeholder{
+    color:black;
+}
+
+.overlay{
+    background-color: black;
+    width: 100%;
+    height: 100%;
+    opacity: 0.8;
+    top:0;
+    left:0;
+    position: absolute;
+    display:none;
+}
